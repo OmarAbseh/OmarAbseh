@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Omar Abseh
 
-🚀 Aspiring Cloud & DevSecOps Engineer | 🛡️ Cybersecurity Enthusiast | 🧠 AI Innovator
+Computer Science Engineering graduate. Cloud, security, and AI. I build real things.
 
 I'm passionate about building secure and scalable cloud infrastructures, integrating AI solutions, and continuously learning in the ever-evolving tech landscape.
 
